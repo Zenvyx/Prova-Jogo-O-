@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[8341,["/Prova-Jogo-O-/_next/static/chunks/0dbhjjzl8qfwv.js","/Prova-Jogo-O-/_next/static/chunks/00gnnk0vziqdp.js"],"default"]
+3:I[97367,["/Prova-Jogo-O-/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"children":[["$","h1",null,{"children":"Prova Jogo"}],["$","$L2",null,{}]]}],[["$","script","script-0",{"src":"/Prova-Jogo-O-/_next/static/chunks/00gnnk0vziqdp.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"TxZ-P9NmqLTmzV7nk37ei"}
+5:null
