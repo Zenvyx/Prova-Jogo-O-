@@ -7,8 +7,9 @@ export default function Character({
 
   const lifePercent = Math.max(0, data.life) + "%";
 
+  // CORREÇÃO: O caminho precisa ser exatamente igual ao nome do repositório no GitHub (/Prova-Jogo-O-)
   const basePath = process.env.NODE_ENV === "production"
-    ? "/prova-jogo"
+    ? "/Prova-Jogo-O-"
     : "";
 
   return (
