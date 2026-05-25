@@ -1,10 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/prova-heroi', 
-  assetPrefix: '/prova-heroi/', 
+  basePath: '/Prova-Jogo-O-',
   images: {
-    unoptimized: true, 
+    unoptimized: true,
   },
 };
 
